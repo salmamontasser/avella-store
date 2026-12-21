@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="تشكيلات AVELLA من العبايات والفساتين والجلابيات والطرح والإكسسوارات النسائية.">
+  <title>AVELLA | أزياء نسائية</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/Hero.webp" as="image">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<header>
+  <div class="masthead">
+    <form class="search" id="search"><label class="sr" for="query">ابحثي في AVELLA</label><input id="query" type="search" placeholder="ابحثي في AVELLA" required><button type="submit" aria-label="بحث"><img src="assets/AkarIconsSearch.svg" alt=""></button></form>
+    <a class="logo" href="#top" aria-label="AVELLA، الرئيسية"><img src="assets/Image211.webp" alt="AVELLA"></a>
+    <div class="tools">
+      <button type="button" class="tool" data-panel="help" aria-label="خدمة العملاء"><img src="assets/Container2.svg" alt=""></button>
+      <button type="button" class="tool" data-panel="favorites" aria-label="المفضلة"><img src="assets/Container1.svg" alt=""><span id="fav-count" class="badge" hidden>0</span></button>
+      <button type="button" class="tool cart" data-panel="cart" aria-label="سلة المشتريات"><img src="assets/Container.svg" alt=""><span id="cart-total">0 ر.س</span></button>
+    </div>
+  </div>
+  <nav aria-label="أقسام المتجر"><a href="#top">الرئيسية</a><button type="button" data-category="abayas">العبايات</button><button type="button" data-category="accessories">الإكسسوارات النسائية</button><button type="button" data-category="dresses">الفساتين والجلابيات</button><button type="button" data-category="skirts-scarves">التنانير والطرح</button><button type="button" data-category="shawls">الجواكت والشيلان</button></nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media"><img src="assets/Hero.webp" alt="" fetchpriority="high"></div><div class="hero-shade"></div><div class="hero-light"></div>
+    <div class="hero-copy"><h1 id="hero-title">أنـاقـة تنـساب مـع كــل خـطـوة</h1><p>من العبايات والفساتين إلى الطرح والإكسسوارات، اكتشفي قطعًا تنسّقينها بأسلوبكِ.</p><a class="button light" href="#collections">تسوّقي الأقسام</a></div>
+    <button class="motion" id="motion" type="button" aria-label="إيقاف حركة الصفحة">❚❚</button>
+  </section>
+  <section class="benefits" aria-label="مميزات المتجر">
+    <article data-reveal><img src="assets/Container3.svg" alt=""><div><h2>أقمشة يابانية وكورية أصلية</h2><p>منتقاة بعناية لضمان سواد فاحم وانسياب مستدام.</p></div></article>
+    <article data-reveal style="--delay:90ms"><img src="assets/Container4.svg" alt=""><div><h2>توصيل سريع لكافة مدن المملكة</h2><p>تغليف فاخر يليق بالإهداء مع تتبع شحنة فوري.</p></div></article>
+    <article data-reveal style="--delay:180ms"><img src="assets/Icon.svg" alt=""><div><h2>استبدال واسترجاع ميسّر</h2><p>مرونة تامة خلال ١٤ يوماً وفق معايير الجودة.</p></div></article>
+  </section>
+  <section class="section category-section" id="collections">
+    <h2 data-reveal>تسوّقي حسب القسم</h2>
+    <div class="category-grid">
+      <button type="button" class="category-card featured" data-category="abayas" data-reveal style="--delay:0ms"><img src="assets/Frame10.webp" alt="العبايات" loading="lazy"><span class="category-label"><span>العبايات<small>سادة سوداء&nbsp; · &nbsp;سادة ملوّنة</small></span><img src="assets/Container5.svg" alt=""></span></button>
+      <button type="button" class="category-card " data-category="dresses" data-reveal style="--delay:75ms"><img src="assets/Frame13.webp" alt="الفساتين والجلابيات" loading="lazy"><span class="category-label"><span>الفساتين والجلابيات</span><img src="assets/Icon1.svg" alt=""></span></button>
+      <button type="button" class="category-card " data-category="skirts-scarves" data-reveal style="--delay:150ms"><img src="assets/Frame15.webp" alt="التنانير والطرح" loading="lazy"><span class="category-label"><span>التنانير والطرح</span><img src="assets/Icon1.svg" alt=""></span></button>
+      <button type="button" class="category-card " data-category="accessories" data-reveal style="--delay:225ms"><img src="assets/Frame14.webp" alt="الإكسسوارات النسائية" loading="lazy"><span class="category-label"><span>الإكسسوارات النسائية</span><img src="assets/Icon1.svg" alt=""></span></button>
+      <button type="button" class="category-card " data-category="shawls" data-reveal style="--delay:300ms"><img src="assets/Frame16.webp" alt="الجواكت والشيلان" loading="lazy"><span class="category-label"><span>الجواكت والشيلان</span><img src="assets/Icon1.svg" alt=""></span></button>
+    </div>
+  </section>
+  <section class="section paired" id="skirts" aria-labelledby="pair-title">
+    <button class="image-button paired-image" type="button" data-product="skirt" data-reveal><img src="assets/Frame31.webp" alt="تنورة صوف خفيف فاخر" loading="lazy"><span>تنورة صوف خفيف فاخر</span></button>
+    <div class="paired-copy" data-reveal><p class="eyebrow">تنسيقات متكاملة</p><h2 id="pair-title">تنانير وطرح</h2><p>تناغم نسيجي متقن بين النعومة الحريرية وهندسة القصّات العصرية.</p><div class="actions"><button class="button light" data-category="skirts" type="button">تسوّقي التنانير</button><button class="button light" data-category="scarves" type="button">تسوّقي الطرح</button></div></div>
+    <button class="image-button paired-image" type="button" data-product="scarf" data-reveal><img src="assets/Frame32.webp" alt="طرحة حرير بترولية منقوشة" loading="lazy"><span>طرحة حرير بترولية منقوشة</span></button>
+  </section>
+  <section class="section split shawls" id="shawls">
+    <div class="editorial-copy" data-reveal><p class="eyebrow">تشكيلة الشتاء الانتقالية</p><h2>شيلان بنقشات مختلفة</h2><p>نقشة هندسية بالرمادي وحواف زهرية على العاجي، أقمشة كشميرية ناعمة لتتويج حضورك بالفخامة والدفء.</p><button class="button " data-category="shawls" type="button">تسوّقي الشيلان<img src="assets/Container6.svg" alt=""></button></div>
+    <div class="shawl-grid"><button class="image-button" type="button" data-product="shawl1" data-reveal style="--delay:0ms"><img src="assets/Frame40.webp" alt="شال عاجي بحواف زهرية" loading="lazy"></button><button class="image-button" type="button" data-product="shawl2" data-reveal style="--delay:95ms"><img src="assets/Frame39.webp" alt="شال بنقشة هندسية" loading="lazy"></button><button class="image-button" type="button" data-product="shawl3" data-reveal style="--delay:190ms"><img src="assets/Frame38.webp" alt="شال أسود بتطريز ذهبي" loading="lazy"></button></div>
+  </section>
+  <section class="section split season" id="season">
+    <div class="editorial-copy" data-reveal><p class="eyebrow">مجموعة الموسم الجديد</p><h2>أناقة في كل حركة</h2><p>اختاري جلابية بتطريز زهري يزيّن الأكمام والواجهة للزيارات واللقاءات العائلية، أو فستانًا بلمعة فضية وأكمام شيفون منسدلة.</p><button class="button " data-category="dresses" type="button">تسوّقي المجموعة<img src="assets/Container6.svg" alt=""></button></div>
+    <div class="season-grid"><button class="image-button" type="button" data-product="dress1" data-reveal style="--delay:0ms"><img src="assets/Frame21.webp" alt="جلابية خضراء" loading="lazy"></button><button class="image-button" type="button" data-product="dress2" data-reveal style="--delay:105ms"><img src="assets/Frame22.webp" alt="فستان عاجي" loading="lazy"></button><button class="image-button" type="button" data-product="dress3" data-reveal style="--delay:210ms"><img src="assets/Frame23.webp" alt="جلابية وردية" loading="lazy"></button></div>
+  </section>
+  <section class="section split exclusive" id="exclusive">
+    <button class="image-button" data-product="navy" type="button" data-reveal><img src="assets/Frame20.webp" alt="عباية كحلية بتطريز عند الأكمام والحواف" loading="lazy"></button>
+    <div class="editorial-copy" data-reveal><p class="eyebrow">إصدار حصري</p><h2>الكحلي بتفاصيل مطرّزة</h2><p>تطريز عند الأكمام والحواف يبرز مع انسياب القماش، مصممة بحب لتلائم أمسياتك الراقية باحتشام فاخر.</p><button class="button " data-category="abayas" type="button">تسوّقي العبايات<img src="assets/Container6.svg" alt=""></button></div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-about"><a class="logo" href="#top" aria-label="AVELLA، الرئيسية"><img src="assets/Image211.webp" alt="AVELLA"></a><p>في <bdi>AVELLA</bdi>، تجدين أزياء نسائية محتشمة لكل يوم ومناسبة، من العبايات السادة السوداء والملوّنة إلى الفساتين والجلابيات بتفاصيلها المطرّزة. وتضمّ تشكيلتنا تنانير وجواكت وطرحًا وشيلانًا وإكسسوارات نسائية، لتختاري منها ما يكمّل إطلالتكِ ويعبّر عن أسلوبكِ.</p></div>
+  <div><h2>أقسام المتجر</h2><ul><li><button type="button" data-category="abayas">العبايات</button></li><li><button type="button" data-category="accessories">الإكسسوارات النسائية</button></li><li><button type="button" data-category="dresses">الفساتين والجلابيات</button></li><li><button type="button" data-category="skirts-scarves">التنانير والطرح</button></li><li><button type="button" data-category="shawls">الجواكت والشيلان</button></li></ul></div>
+  <div><h2>خدمة العملاء</h2><ul><li><button type="button" data-info="contact">خدمة العملاء (واتساب مباشر)</button></li><li><button type="button" data-info="tracking">تتبع الشحنة الفوري</button></li><li><button type="button" data-info="returns">سياسة الاستبدال والاسترجاع (14 يوماً)</button></li><li><button type="button" data-info="shipping">الشحن والتوصيل لدول الخليج</button></li><li><button type="button" data-info="sizes">دليل القياسات والأقمشة</button></li></ul></div>
+  <div class="footer-base"><small>© 2025 AVELLA. جميع الحقوق محفوظة لعلامة AVELLA التجارية بالمملكة العربية السعودية.</small><div><button type="button" data-info="compliance">الامتثال التجاري</button><button type="button" data-info="terms">الشروط والأحكام</button><button type="button" data-info="privacy">سياسة الخصوصية</button></div></div>
+</footer>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" id="close" aria-label="إغلاق">×</button></div><div id="dialog-body"></div></dialog>
+<p id="status" role="status"></p>
+</html>
